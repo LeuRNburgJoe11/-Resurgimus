@@ -1,0 +1,19 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime data: graph databases and encryption keys must never be committed
+/data/*
+!/data/.gitkeep
+*.rl
+*.rl-*
+.keys/
+*.key
